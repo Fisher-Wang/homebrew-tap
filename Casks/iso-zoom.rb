@@ -13,15 +13,21 @@ cask "iso-zoom" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "IsoZoom.app"
   binary "#{appdir}/IsoZoom.app/Contents/Resources/bin/iso_zoom"
   binary "#{appdir}/IsoZoom.app/Contents/Resources/bin/iso_zoom", target: "isozoom"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/IsoZoom.app"]
+  if respond_to?(:postflight_steps)
+    postflight_steps do
+      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/IsoZoom.app"]
+    end
+  else
+    postflight do
+      system_command "/usr/bin/xattr",
+                     args: ["-dr", "com.apple.quarantine", "#{appdir}/IsoZoom.app"]
+    end
   end
 
   uninstall quit: "com.isozoom.app"
