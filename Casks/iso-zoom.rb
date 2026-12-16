@@ -1,6 +1,6 @@
 cask "iso-zoom" do
-  version "1.0.0"
-  sha256 "815805a295e2339e7c56f9057de6f2de3b546c130dcb88e3305a03e7c1957428"
+  version "1.0.1"
+  sha256 "3acca657761ac48861d5d89602638efdc97c7a70473ba3da2117d4d64d7594d0"
 
   url "https://github.com/Fisher-Wang/iso_zoom/releases/download/v#{version}/IsoZoom-#{version}-arm64.zip"
   name "IsoZoom"
@@ -16,8 +16,7 @@ cask "iso-zoom" do
   depends_on macos: :sonoma
 
   app "IsoZoom.app"
-  binary "#{appdir}/IsoZoom.app/Contents/Resources/bin/iso_zoom"
-  binary "#{appdir}/IsoZoom.app/Contents/Resources/bin/iso_zoom", target: "isozoom"
+  binary "#{appdir}/IsoZoom.app/Contents/Resources/bin/isozoom"
 
   if respond_to?(:postflight_steps)
     postflight_steps do
@@ -43,6 +42,6 @@ cask "iso-zoom" do
          brew install --cask blackhole-2ch
     3. 启动方式：
          - 在启动台 / 应用程序中打开 IsoZoom.app
-         - 或终端直接运行：iso_zoom "https://us06web.zoom.us/j/..."（也可用别名 isozoom）
+         - 或终端直接运行：isozoom "https://us06web.zoom.us/j/..."
   EOS
 end
