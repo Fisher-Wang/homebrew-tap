@@ -1,6 +1,6 @@
 cask "iso-zoom" do
-  version "1.0.1"
-  sha256 "3acca657761ac48861d5d89602638efdc97c7a70473ba3da2117d4d64d7594d0"
+  version "1.1.0"
+  sha256 "8a1a4fc6e8cf84c00917f469ec52ad326c94287d6a8478e6ddf9b9d3abbf493c"
 
   url "https://github.com/Fisher-Wang/iso_zoom/releases/download/v#{version}/IsoZoom-#{version}-arm64.zip"
   name "IsoZoom"
