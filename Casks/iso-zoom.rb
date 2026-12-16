@@ -1,10 +1,10 @@
 cask "iso-zoom" do
-  version "1.1.0"
-  sha256 "8a1a4fc6e8cf84c00917f469ec52ad326c94287d6a8478e6ddf9b9d3abbf493c"
+  version "1.2.0"
+  sha256 "957a96997b5e24c8f8ba410afe90bd5dd8d3818b33177324d7b020d2f4d54f29"
 
   url "https://github.com/Fisher-Wang/iso_zoom/releases/download/v#{version}/IsoZoom-#{version}-arm64.zip"
   name "IsoZoom"
-  desc "Isolated Zoom Web Client silent background recorder with 1-click speaking"
+  desc "Isolated Zoom silent recorder with local Qwen3-ASR transcription & speaker voiceprints"
   homepage "https://github.com/Fisher-Wang/iso_zoom"
 
   livecheck do
@@ -14,6 +14,7 @@ cask "iso-zoom" do
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
+  depends_on formula: "uv"
 
   app "IsoZoom.app"
   binary "#{appdir}/IsoZoom.app/Contents/Resources/bin/isozoom"
@@ -38,10 +39,12 @@ cask "iso-zoom" do
 
   caveats <<~EOS
     1. 首次检测到会议声音时，请在系统弹窗中允许 IsoZoom 的「仅系统音频录制」(System Audio Recording Only) 权限。
-    2. 如需启用会议中途一键「🎤 临时发言」，可额外安装开源虚拟声卡驱动：
+    2. 默认启用本地离线 Qwen3-ASR 语音转写与 3D-Speaker 跨会议实名声纹识别（首次使用时自动配置推理环境，也可运行 `isozoom --setup-local` 预热）。
+    3. 如需启用会议中途一键「🎤 临时发言」，可额外安装开源虚拟声卡驱动：
          brew install --cask blackhole-2ch
-    3. 启动方式：
+    4. 启动与转写方式：
          - 在启动台 / 应用程序中打开 IsoZoom.app
-         - 或终端直接运行：isozoom "https://us06web.zoom.us/j/..."
+         - 终端命令：isozoom "https://us06web.zoom.us/j/..."
+         - 离线实名转写：isozoom --transcribe recording.m4a
   EOS
 end
