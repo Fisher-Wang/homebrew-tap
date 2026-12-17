@@ -1,6 +1,6 @@
 cask "iso-zoom" do
-  version "1.2.1"
-  sha256 "4411e0e14ff8de5a3b559541217f04eed745a845923588e85931fd45394d5618"
+  version "1.2.2"
+  sha256 "b65766132982520ab41b1c9a55a46d5f1b3ccc0cd6017d64a97e0b352df90675"
 
   url "https://github.com/Fisher-Wang/iso_zoom/releases/download/v#{version}/IsoZoom-#{version}-arm64.zip"
   name "IsoZoom"
@@ -46,5 +46,6 @@ cask "iso-zoom" do
          - 在启动台 / 应用程序中打开 IsoZoom.app
          - 终端命令：isozoom "https://us06web.zoom.us/j/..."
          - 离线实名转写：isozoom --transcribe recording.m4a
+    5. 新录音和随录音生成的转写稿、字幕保存在 ~/IsoZoom/recordings/，旧录音保留在原目录。
   EOS
 end
