@@ -1,18 +1,18 @@
 # Fisher-Wang Homebrew Tap
 
-Official Homebrew Tap for **IsoZoom** — isolated Zoom Web Client silent background recorder for macOS (Apple Silicon / macOS 14.2+).
+Official Homebrew Tap for **Oh My Meeting** (`oh-my-meeting` / `omm`) — bot-free macOS meeting workbench with built-in isolated WebView, CoreAudio silent recording, local Apple Silicon `Qwen3-ASR` transcription & cross-meeting speaker voiceprints (macOS 14.2+ / Apple Silicon).
 
 ## Install
 
 ```bash
-brew install --cask Fisher-Wang/tap/iso-zoom
+brew install --cask Fisher-Wang/tap/oh-my-meeting
 ```
 
 Or add the tap first:
 
 ```bash
 brew tap Fisher-Wang/tap
-brew install --cask iso-zoom
+brew install --cask oh-my-meeting
 ```
 
 ### Optional: Enable 1-Click Mid-Meeting Speaking
@@ -24,6 +24,6 @@ brew install --cask blackhole-2ch
 ## Upgrade & Uninstall
 
 ```bash
-brew upgrade --cask iso-zoom
-brew uninstall --cask iso-zoom
+brew upgrade --cask oh-my-meeting
+brew uninstall --cask oh-my-meeting
 ```
