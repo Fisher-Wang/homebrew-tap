@@ -1,6 +1,6 @@
 # Fisher-Wang Homebrew Tap
 
-Official Homebrew Tap for [IsoZoom](https://github.com/Fisher-Wang/iso_zoom) — isolated Zoom Web Client silent background recorder for macOS (Apple Silicon / macOS 14.2+).
+Official Homebrew Tap for **IsoZoom** — isolated Zoom Web Client silent background recorder for macOS (Apple Silicon / macOS 14.2+).
 
 ## Install
 

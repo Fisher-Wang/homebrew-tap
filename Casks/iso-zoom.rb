@@ -2,10 +2,10 @@ cask "iso-zoom" do
   version "1.2.4"
   sha256 "4793a3331a327167c7c93d727d10690951e96c36cd8794f1d1799c174e6a7cc3"
 
-  url "https://github.com/Fisher-Wang/iso_zoom/releases/download/v#{version}/IsoZoom-#{version}-arm64.zip"
+  url "https://github.com/Fisher-Wang/homebrew-tap/releases/download/v#{version}/IsoZoom-#{version}-arm64.zip"
   name "IsoZoom"
   desc "Isolated Zoom silent recorder with local Qwen3-ASR transcription & speaker voiceprints"
-  homepage "https://github.com/Fisher-Wang/iso_zoom"
+  homepage "https://github.com/Fisher-Wang/homebrew-tap"
 
   livecheck do
     url :url
