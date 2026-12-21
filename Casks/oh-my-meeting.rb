@@ -1,6 +1,6 @@
 cask "oh-my-meeting" do
-  version "2.0.1"
-  sha256 "2eab531edb7870c8bdbb81c2e6f5acf4553f816deb155856f431fcd3be72850b"
+  version "2.0.2"
+  sha256 "a4beea5bd54db000886e91fff5ff8e83fbffe32bcd0d17356f9b926aa4748d2b"
 
   url "https://github.com/Fisher-Wang/homebrew-tap/releases/download/v#{version}/oh-my-meeting-#{version}-arm64.zip"
   name "Oh My Meeting"
